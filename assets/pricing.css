@@ -1,3 +1,16 @@
 .plan-icon.hours12{background:#eaf0fc;color:#597cbe}.plan-icon.hours24{background:#fff4dc;color:#cc9425}.plan-icon.monthly{background:#e2f5e8;color:#2b8155}
 .payment-summary{border:1px solid #e5ebe6;border-radius:9px;background:#f8fbf8;padding:12px 14px;margin:16px 0 18px}.payment-summary>div{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:7px 0;font-size:11px}.payment-summary span{color:#77837c}.payment-summary strong{color:#203b2c;text-align:right}.payment-summary .payment-total{border-top:1px solid #e1e9e2;margin-top:5px;padding-top:12px}.payment-total strong{font:800 20px Manrope,sans-serif;color:#176b50}
 .provider-select{width:100%;height:43px;border:1px solid #dfe6e1;border-radius:7px;padding:0 10px;margin:0 0 14px;background:#fff;color:#203b2c;font:13px 'DM Sans',sans-serif}
+.merchant-payment{border:1px solid #dbe8df;border-radius:7px;background:#f7fbf8;margin:0 0 12px;padding:9px 11px;font-size:11px}.merchant-payment>div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:3px 0}.merchant-payment span{color:#77837c}.merchant-payment strong,.merchant-payment a{color:#176b50;font-weight:800;text-decoration:none;text-align:right}
+
+.payment-summary{border-color:#d3e7d5;background:#f1f8f1}
+.payment-summary strong,.payment-summary .payment-total strong{color:#355f3c}
+.payment-summary .payment-total{border-color:#d7e8d9}
+.provider-select{border-color:#d3e7d5;background:#fbfffb;color:#345c3b}
+.merchant-payment{border-color:#cfe4d2;background:#f0f8f1}
+.merchant-payment strong,.merchant-payment a{color:#477d50}
+.reference-hint{margin:6px 0 12px;color:#72807b;font-size:10px;line-height:1.45}
+.service-entry{display:inline-flex;align-items:center;gap:12px;margin-top:20px;padding:11px 15px;border-radius:8px;background:#fff;color:#176b3a;text-decoration:none;font-size:12px;font-weight:700;box-shadow:0 5px 16px #103f2a24;transition:transform .18s,background .18s}
+.service-entry:hover{transform:translateY(-1px);background:#eaf7ed}
+.service-entry span:last-child{font-size:16px}
+.service-entry:focus-visible{outline:3px solid #d2f0d9;outline-offset:3px}

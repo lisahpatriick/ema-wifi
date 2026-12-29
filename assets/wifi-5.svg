@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#edf8ee"/>
+      <stop offset="1" stop-color="#bfdfc3"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#222923"/>
+      <stop offset="1" stop-color="#111512"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="126" cy="119" r="95" fill="#fff" opacity=".38"/>
+  <circle cx="705" cy="443" r="180" fill="#8fc99a" opacity=".22"/>
+  <path d="M0 452c167-57 279-36 404 5s260 48 396-15v158H0z" fill="#aed6b3"/>
+  <ellipse cx="400" cy="472" rx="212" ry="24" fill="#171c18" opacity=".14"/>
+  <rect x="203" y="118" width="394" height="275" rx="24" fill="url(#panel)"/>
+  <rect x="221" y="137" width="358" height="236" rx="11" fill="#e9f6ea"/>
+  <path d="M350 230c28-29 72-29 100 0M336 211c36-37 92-37 128 0M322 192c44-45 112-45 156 0" fill="none" stroke="#548c5b" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="400" cy="251" r="9" fill="#548c5b"/>
+  <path d="M165 399h470l47 41H118z" fill="#303832"/>
+  <path d="M333 409h134l14 15H319z" fill="#aad8af"/>
+  <text x="400" y="309" text-anchor="middle" fill="#171c18" font-family="Arial,sans-serif" font-size="23" font-weight="700">CHAGUA KIFURUSHI CHAKO</text>
+  <text x="400" y="512" text-anchor="middle" fill="#171c18" font-family="Arial,sans-serif" font-size="30" font-weight="700">UNGANISHA LEO</text>
+  <text x="400" y="547" text-anchor="middle" fill="#405f45" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">MANUEL DELEBOS WIFI</text>
+</svg>

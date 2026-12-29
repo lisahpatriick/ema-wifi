@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d5eed8"/>
+      <stop offset="1" stop-color="#f3faf3"/>
+    </linearGradient>
+    <linearGradient id="device" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#303832"/>
+      <stop offset="1" stop-color="#121713"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="670" cy="105" r="145" fill="#fff" opacity=".42"/>
+  <path d="M0 460c169-47 274-42 408 1s245 47 392-12v151H0z" fill="#b9dfbf"/>
+  <ellipse cx="404" cy="474" rx="240" ry="24" fill="#171c18" opacity=".12"/>
+  <rect x="198" y="153" width="277" height="220" rx="17" fill="url(#device)"/>
+  <rect x="213" y="168" width="247" height="189" rx="8" fill="#e9f6ea"/>
+  <path d="M303 246c20-21 52-21 72 0M288 230c29-30 73-30 102 0M272 213c38-39 96-39 134 0" fill="none" stroke="#548c5b" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="339" cy="262" r="8" fill="#548c5b"/>
+  <path d="M475 223h112a24 24 0 0 1 24 24v170a24 24 0 0 1-24 24H475a24 24 0 0 1-24-24V247a24 24 0 0 1 24-24" fill="url(#device)"/>
+  <rect x="463" y="248" width="136" height="142" rx="13" fill="#e9f6ea"/>
+  <path d="M492 312c14-15 37-15 51 0M482 300c20-21 53-21 73 0M472 288c26-27 68-27 94 0" fill="none" stroke="#548c5b" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="517" cy="322" r="6" fill="#548c5b"/>
+  <text x="400" y="500" text-anchor="middle" fill="#171c18" font-family="Arial,sans-serif" font-size="28" font-weight="700">MTANDAO KWA VIFAA VYAKO</text>
+  <text x="400" y="540" text-anchor="middle" fill="#405f45" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">MANUEL DELEBOS WIFI</text>
+</svg>

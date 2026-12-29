@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d5eed8"/>
+      <stop offset="1" stop-color="#f3faf3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#background)"/>
+  <circle cx="660" cy="100" r="150" fill="#fff" opacity=".36"/>
+  <path d="M0 448c160-55 265-39 404 5s268 47 396-10v157H0z" fill="#b9dfbf"/>
+  <ellipse cx="402" cy="478" rx="246" ry="27" fill="#24432b" opacity=".14"/>
+  <path d="M345 220c30-31 80-31 110 0m-125-21c38-39 102-39 140 0m-156-21c47-48 125-48 172 0" fill="none" stroke="#4a8a55" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="400" cy="241" r="8" fill="#4a8a55"/>
+  <rect x="270" y="336" width="110" height="72" rx="8" fill="#232a24"/>
+  <rect x="279" y="345" width="92" height="52" rx="4" fill="#e9f6ea"/>
+  <path d="M260 411h130l15 15H245z" fill="#303832"/>
+  <rect x="430" y="325" width="62" height="104" rx="13" fill="#232a24"/>
+  <rect x="437" y="337" width="48" height="77" rx="7" fill="#e9f6ea"/>
+  <circle cx="461" cy="420" r="3" fill="#8fc99a"/>
+  <circle cx="347" cy="305" r="27" fill="#b77a55"/>
+  <path d="M319 300c1-26 54-34 60 3l-10 15h-42z" fill="#252b26"/>
+  <path d="M308 365c4-31 23-45 40-45s37 14 41 45v46h-81z" fill="#198754"/>
+  <circle cx="455" cy="298" r="25" fill="#8e5e43"/>
+  <path d="M430 294c2-22 48-29 53 3l-9 13h-36z" fill="#252b26"/>
+  <path d="M416 362c4-28 21-41 39-41s35 13 39 41v58h-78z" fill="#668f55"/>
+  <text x="400" y="524" text-anchor="middle" fill="#172019" font-family="Arial,sans-serif" font-size="27" font-weight="700">UNGA NISHWA KILA MAHALI</text>
+  <text x="400" y="555" text-anchor="middle" fill="#385440" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">MANUEL DELEBOS WIFI</text>
+</svg>

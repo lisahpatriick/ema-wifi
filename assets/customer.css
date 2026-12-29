@@ -1,0 +1,38 @@
+.customer-page{min-height:100vh;display:flex;flex-direction:column}
+.service-main{width:min(680px,calc(100% - 36px));margin:34px auto 46px;flex:1}
+.service-back{display:inline-block;margin-bottom:14px;color:#477d50;text-decoration:none;font-size:12px;font-weight:700}
+.service-back:hover,.service-help:hover{text-decoration:underline}
+.service-card{padding:30px;background:#fff;border:1px solid #d8e8dc;border-radius:15px;box-shadow:0 12px 38px #18372d12}
+.service-card h1{margin:7px 0 9px;color:#26352b;font:700 26px Manrope,Arial,sans-serif;letter-spacing:-.5px}
+.service-intro{margin:0 0 22px;color:#66756a;font-size:13px;line-height:1.6}
+#service-lookup-form label{display:block;margin:14px 0 7px;color:#26352b;font-size:12px;font-weight:700}
+#service-lookup-form .phone-input{margin-bottom:4px}
+#service-lookup-form>button{width:100%;height:43px;margin-top:14px;font-size:12px}
+#service-lookup-form>button:disabled{opacity:.65;cursor:wait}
+.service-message{min-height:18px;margin:10px 0 0;color:#a52c2c;font-size:12px}
+.service-result{margin-top:18px;padding:19px;border:1px solid #d8e8dc;border-radius:11px;background:#fbfefb}
+.service-result-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:15px}
+.service-result-heading .eyebrow{margin:0 0 7px;font-size:9px}
+.service-result-heading h2{margin:0;color:#26352b;font:700 19px Manrope,Arial,sans-serif}
+.service-duration{margin:5px 0 0;color:#66756a;font-size:12px}
+.service-status{flex:0 0 auto;padding:7px 10px;border-radius:20px;background:#fff4dc;color:#805c12;font-size:10px;font-weight:800}
+.service-status.status-confirmed{background:#e7f5eb;color:#176b3a}
+.service-status.status-rejected{background:#fbe9e7;color:#8e302a}
+.service-details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:17px 0;padding:13px 0;border-top:1px solid #e5eee6;border-bottom:1px solid #e5eee6}
+.service-details div{display:grid;gap:5px}
+.service-details dt{color:#72807b;font-size:10px}
+.service-details dd{margin:0;color:#26352b;font-size:12px;font-weight:700}
+.service-progress{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.service-progress li{display:flex;align-items:center;gap:10px;color:#72807b;font-size:11px}
+.service-progress li:before{content:"";width:9px;height:9px;flex:0 0 9px;border:2px solid #cbd7cd;border-radius:50%;background:#fff}
+.service-progress li.is-complete{color:#176b3a;font-weight:700}
+.service-progress li.is-complete:before{border-color:#198754;background:#198754;box-shadow:inset 0 0 0 2px #fff}
+.service-progress li.is-pending{color:#805c12;font-weight:700}
+.service-progress li.is-pending:before{border-color:#d19a28;background:#fff4dc}
+.service-progress li.is-rejected{color:#8e302a;font-weight:700}
+.service-progress li.is-rejected:before{border-color:#bf5147;background:#fbe9e7}
+.service-note{margin:15px 0 0;padding:11px 12px;border-radius:8px;background:#f1f8f2;color:#355f3c;font-size:11px;line-height:1.55}
+.router-notice{margin:10px 0 0;color:#72807b;font-size:10px;line-height:1.5}
+.service-help{display:inline-block;margin-top:18px;color:#176b50;font-size:11px;font-weight:700;text-decoration:none}
+.help-footer{width:min(1000px,calc(100% - 36px));display:flex;justify-content:space-between;gap:12px;margin:0 auto 20px;padding:16px 20px;border-radius:10px;background:#198754;color:#e2f3e6;font-size:10px}
+@media(max-width:560px){.service-main{margin:20px auto 30px}.service-card{padding:21px}.service-card h1{font-size:22px}.service-result{padding:14px}.service-result-heading{flex-direction:column}.service-details{gap:8px}.help-footer{flex-direction:column;align-items:center;text-align:center}}

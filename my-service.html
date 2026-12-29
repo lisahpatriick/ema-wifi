@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#198754">
+  <title data-i18n-title="service_page_title">Hali ya huduma yangu — Manuel Delebos WiFi</title>
+  <link rel="stylesheet" href="/assets/style.css?v=20261229-system-background">
+  <link rel="stylesheet" href="/assets/pricing.css?v=20261230-optional-reference">
+  <link rel="stylesheet" href="/assets/customer.css?v=20261229-customer-status">
+  <script src="/assets/language.js?v=20261230-optional-reference" defer></script>
+  <script src="/assets/customer.js?v=20261230-optional-reference" defer></script>
+</head>
+<body class="customer-page">
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Manuel Delebos WiFi mwanzo">
+      <span class="brand-mark">M</span>
+      <span>Manuel <span class="brand-light">Delebos WiFi</span></span>
+    </a>
+    <div class="language-picker">
+      <button class="language-toggle" type="button" aria-label="Badili lugha" data-i18n-aria="language_button" aria-expanded="false" aria-controls="service-language-menu"><span aria-hidden="true">◎</span><span data-language-current>SW</span><span aria-hidden="true">⌄</span></button>
+      <div class="language-menu" id="service-language-menu" hidden role="group" aria-label="Lugha / Language">
+        <button type="button" data-language="sw" aria-pressed="true">Kiswahili</button>
+        <button type="button" data-language="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+  </header>
+  <main class="service-main">
+    <a class="service-back" href="/" data-i18n="back_home">← Rudi mwanzo</a>
+    <section class="service-card">
+      <p class="eyebrow dark">MANUEL DELEBOS WIFI</p>
+      <h1 data-i18n="service_heading">Hali ya huduma yangu</h1>
+      <p class="service-intro" data-i18n="service_page_intro">Weka namba ya simu uliyotumia kulipa. Kumbukumbu ya muamala ni hiari; usipoiweka, tutaonyesha ombi lako la mwisho.</p>
+      <form id="service-lookup-form">
+        <label for="service-phone" data-i18n="service_phone_label">Namba ya simu uliyotumia kulipa</label>
+        <div class="phone-input"><span>🇹🇿 &nbsp;+255</span><input id="service-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="7XX XXX XXX" data-i18n-placeholder="phone_placeholder" maxlength="9" required></div>
+        <label for="service-reference" data-i18n="service_reference_optional">Kumbukumbu ya muamala (hiari)</label>
+        <div class="phone-input"><input id="service-reference" name="transactionReference" type="text" inputmode="text" autocomplete="off" placeholder="Hiari: ABC123456" data-i18n-placeholder="reference_optional_placeholder" maxlength="32"></div>
+        <p class="reference-hint" data-i18n="reference_optional_hint">Utaipata kwenye SMS ya HaloPesa. Kama huna, acha wazi.</p>
+        <button class="choose-button primary" type="submit" data-i18n="service_lookup">Angalia hali</button>
+        <p id="service-message" class="service-message" role="status" aria-live="polite"></p>
+      </form>
+      <section id="service-result" class="service-result" hidden aria-live="polite">
+        <div class="service-result-heading">
+          <div>
+            <p class="eyebrow dark" data-i18n="service_request_title">Maendeleo ya ombi lako</p>
+            <h2 id="service-package"></h2>
+            <p id="service-duration" class="service-duration"></p>
+          </div>
+          <span id="service-status" class="service-status"></span>
+        </div>
+        <dl class="service-details">
+          <div><dt data-i18n="service_date">Tarehe ya ombi</dt><dd id="service-date"></dd></div>
+          <div><dt data-i18n="service_amount">Kiasi cha malipo</dt><dd id="service-amount"></dd></div>
+        </dl>
+        <ol class="service-progress">
+          <li class="is-complete"><span data-i18n="service_progress_received">Ombi limepokelewa</span></li>
+          <li id="payment-progress"><span data-i18n="service_progress_payment">Uhakiki wa malipo</span></li>
+          <li class="is-waiting"><span data-i18n="service_progress_wifi">Ruhusa ya WiFi</span></li>
+        </ol>
+        <p id="service-note" class="service-note"></p>
+        <p class="router-notice" data-i18n="service_router_notice">Mfumo haupokei hali ya muunganisho wa router kwa sasa, kwa hiyo hauwezi kuthibitisha kama kifaa chako kimeunganishwa.</p>
+      </section>
+      <a class="service-help" href="/help" data-i18n="service_help_link">Unahitaji msaada? Wasiliana nasi</a>
+    </section>
+  </main>
+  <footer class="help-footer"><span>© <span id="service-year"></span> Manuel Delebos WiFi</span><span data-i18n="footer_tagline">Mtandao wako. Ulimwengu wako.</span></footer>
+</body>
+</html>

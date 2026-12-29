@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e5f5e7"/>
+      <stop offset="1" stop-color="#b9dfbf"/>
+    </linearGradient>
+    <linearGradient id="router" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#333b35"/>
+      <stop offset="1" stop-color="#151a16"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#background)"/>
+  <circle cx="670" cy="112" r="145" fill="#fff" opacity=".3"/>
+  <circle cx="110" cy="500" r="180" fill="#80bc88" opacity=".2"/>
+  <path d="M0 446c146-55 260-38 390 5s274 49 410-11v160H0z" fill="#afd8b5"/>
+  <ellipse cx="400" cy="472" rx="238" ry="28" fill="#24432b" opacity=".16"/>
+  <path d="M244 335 194 168h28l64 167m220 0 64-167h28l-50 167" fill="none" stroke="#252c27" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M197 345c0-25 20-45 45-45h316c25 0 45 20 45 45v73c0 25-20 45-45 45H242c-25 0-45-20-45-45z" fill="url(#router)"/>
+  <path d="M218 365h364" stroke="#58635a" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="264" cy="400" r="7" fill="#a8dcb0"/>
+  <circle cx="291" cy="400" r="7" fill="#a8dcb0" opacity=".7"/>
+  <circle cx="318" cy="400" r="7" fill="#a8dcb0" opacity=".45"/>
+  <path d="M350 230c28-29 72-29 100 0m-114-20c36-37 92-37 128 0m-142-20c44-45 112-45 156 0" fill="none" stroke="#4a8a55" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="400" cy="250" r="8" fill="#4a8a55"/>
+  <text x="400" y="522" text-anchor="middle" fill="#172019" font-family="Arial,sans-serif" font-size="27" font-weight="700">WI-FI YA KASI, KILA SIKU</text>
+  <text x="400" y="553" text-anchor="middle" fill="#385440" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">MANUEL DELEBOS WIFI</text>
+</svg>

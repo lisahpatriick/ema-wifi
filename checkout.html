@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#198754">
+  <title data-i18n-title="checkout_page_title">Malipo — Manuel Delebos WiFi</title>
+  <link rel="stylesheet" href="/assets/style.css?v=20261229-system-background">
+  <link rel="stylesheet" href="/assets/pricing.css?v=20261230-checkout-page">
+  <link rel="stylesheet" href="/assets/checkout.css?v=20261230-checkout-page">
+  <script src="/assets/language.js?v=20261230-checkout-page" defer></script>
+  <script src="/assets/checkout.js?v=20261230-checkout-page" defer></script>
+</head>
+<body class="checkout-page">
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Manuel Delebos WiFi mwanzo">
+      <span class="brand-mark">M</span>
+      <span>Manuel <span class="brand-light">Delebos WiFi</span></span>
+    </a>
+    <div class="language-picker">
+      <button class="language-toggle" type="button" aria-label="Badili lugha" data-i18n-aria="language_button" aria-expanded="false" aria-controls="checkout-language-menu"><span aria-hidden="true">◎</span><span data-language-current>SW</span><span aria-hidden="true">⌄</span></button>
+      <div class="language-menu" id="checkout-language-menu" hidden role="group" aria-label="Lugha / Language">
+        <button type="button" data-language="sw" aria-pressed="true">Kiswahili</button>
+        <button type="button" data-language="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+  </header>
+  <main class="checkout-main">
+    <a class="checkout-back" href="/" data-i18n="back_home">← Rudi mwanzo</a>
+    <section class="checkout-card">
+      <p class="eyebrow dark" data-i18n="checkout_title">Kamilisha oda yako</p>
+      <h1 id="checkout-package" data-i18n="loading_packages">Inapakia kifurushi...</h1>
+      <div class="checkout-summary">
+        <span id="checkout-duration"></span>
+        <strong id="checkout-price"></strong>
+      </div>
+      <p id="checkout-error" class="checkout-message error" role="status" aria-live="polite"></p>
+      <div id="checkout-content" hidden>
+        <div class="payment-methods" role="group" aria-label="Chagua njia ya malipo" data-i18n-aria="payment_method_label">
+          <button class="payment-method active" type="button" data-method="mobile" aria-pressed="true">
+            <span aria-hidden="true">◉</span><span data-i18n="mobile_payment_option">Lipa kwa simu</span>
+          </button>
+          <button class="payment-method" type="button" data-method="cash" aria-pressed="false">
+            <span aria-hidden="true">▣</span><span data-i18n="cash_payment_option">Lipa cash</span>
+          </button>
+        </div>
+
+        <section id="mobile-payment" class="checkout-method">
+          <div class="merchant-payment">
+            <div><span data-i18n="recipient_name">Jina la mpokeaji</span><strong>Emanuel Justine Mkimbo</strong></div>
+            <div><span data-i18n="halopesa_number">Namba ya HaloPesa</span><strong>0625 361 938</strong></div>
+          </div>
+          <p class="setup-note" data-i18n="payment_instructions">Tuma kiasi kilichoonyeshwa kupitia HaloPesa. Usiweke PIN kwenye tovuti hii; itumie ndani ya HaloPesa pekee.</p>
+          <div class="security-notice" data-i18n="pin_security_notice">Usiandike PIN ya HaloPesa hapa. Ingiza PIN ndani ya app/USSD rasmi ya HaloPesa pekee.</div>
+          <form id="payment-form">
+            <label for="payment-phone" data-i18n="phone_used">Namba ya simu uliyotumia kutuma pesa</label>
+            <div class="phone-input"><span>🇹🇿 &nbsp;+255</span><input id="payment-phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="7XX XXX XXX" data-i18n-placeholder="phone_placeholder" maxlength="9" required></div>
+            <label for="payment-reference" data-i18n="transaction_reference_optional">Kumbukumbu ya muamala (hiari)</label>
+            <div class="phone-input"><input id="payment-reference" type="text" inputmode="text" autocomplete="off" placeholder="Hiari: ABC123456" data-i18n-placeholder="reference_optional_placeholder" maxlength="32"></div>
+            <p class="reference-hint" data-i18n="reference_optional_hint">Utaipata kwenye SMS ya HaloPesa. Kama huna, acha wazi.</p>
+            <button id="submit-payment" class="choose-button primary" type="submit" data-i18n="confirm_payment">Nimetuma pesa — thibitisha</button>
+          </form>
+        </section>
+
+        <section id="cash-payment" class="checkout-method" hidden>
+          <p class="cash-instructions" data-i18n="cash_instructions">Kwa malipo ya cash, wasiliana na msimamizi kupanga namna ya kulipia kifurushi hiki.</p>
+          <div class="cash-contacts">
+            <a href="tel:+255627253963"><span aria-hidden="true">☎</span><span data-i18n="call_us">Piga simu</span></a>
+            <a id="cash-whatsapp" href="https://wa.me/255627253963" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◉</span><span>WhatsApp</span></a>
+            <a id="cash-sms" href="sms:+255627253963"><span aria-hidden="true">✉</span><span data-i18n="send_sms">Tuma SMS</span></a>
+          </div>
+        </section>
+        <p id="payment-message" class="checkout-message" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="checkout-footer"><span>© <span id="checkout-year"></span> Manuel Delebos WiFi</span><span data-i18n="footer_tagline">Mtandao wako. Ulimwengu wako.</span></footer>
+</body>
+</html>

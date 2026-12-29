@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#198754">
+  <title data-i18n-title="admin_title">Dashboard — Manuel Delebos WiFi</title>
+  <link rel="stylesheet" href="/assets/admin.css?v=20261229-admin-accounts">
+  <script src="/assets/language.js?v=20261230-optional-reference" defer></script>
+  <script src="/assets/admin.js?v=20261230-optional-reference" defer></script>
+</head>
+<body>
+  <main class="admin-shell">
+    <header class="admin-header">
+      <a class="admin-brand" href="/" aria-label="Rudi mwanzo" data-i18n-aria="back_home">
+        <span class="brand-mark">M</span>
+        <span>Manuel Delebos <strong>WiFi</strong></span>
+      </a>
+      <div class="owner-actions">
+        <div class="language-picker">
+          <button class="language-toggle" type="button" aria-label="Badili lugha" data-i18n-aria="language_button" aria-expanded="false" aria-controls="admin-language-menu"><span aria-hidden="true">◎</span><span data-language-current>SW</span><span aria-hidden="true">⌄</span></button>
+          <div class="language-menu" id="admin-language-menu" hidden role="group" aria-label="Lugha / Language"><button type="button" data-language="sw" aria-pressed="true">Kiswahili</button><button type="button" data-language="en" aria-pressed="false">English</button></div>
+        </div>
+        <span id="owner-badge" class="owner-badge" data-i18n="owner_role" hidden>Mmiliki</span>
+        <button id="logout" class="secondary" data-i18n="logout" type="button" hidden>Toka</button>
+      </div>
+    </header>
+
+    <section id="auth-section" class="auth-card">
+      <p class="eyebrow" data-i18n="owner_area">ENEO LA MMILIKI</p>
+      <h1 id="auth-title" data-i18n="login_title">Ingia kwenye dashboard</h1>
+      <p id="auth-description" class="muted" data-i18n="login_intro">Tumia password ya akaunti yako ya admin.</p>
+      <form id="register-form" hidden>
+        <label for="owner-name" data-i18n="owner_name">Jina la mmiliki</label>
+        <input id="owner-name" name="ownerName" autocomplete="name" minlength="2" maxlength="60" required>
+        <label for="register-password" data-i18n="new_admin_password">Tengeneza password yako</label>
+        <input id="register-password" name="password" type="password" autocomplete="new-password" minlength="12" required>
+        <button type="submit" data-i18n="register_owner">Sajili mmiliki</button>
+        <p class="form-hint" data-i18n="registration_once">Sajili akaunti ya mmiliki mara moja. Tumia password binafsi yenye angalau herufi 12.</p>
+        <p id="register-message" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+      <form id="login-form">
+        <label for="admin-password" data-i18n="admin_password">Password yako ya admin</label>
+        <input id="admin-password" type="password" autocomplete="current-password" minlength="12" required>
+        <button type="submit" data-i18n="login">Ingia</button>
+        <p id="login-message" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="dashboard" class="dashboard-layout" hidden>
+      <aside class="sidebar" aria-label="Menyu ya dashboard" data-i18n-aria="sidebar_label">
+        <p class="sidebar-label" data-i18n="sidebar_label">USIMAMIZI</p>
+        <button class="nav-item active" type="button" data-view="overview" data-i18n="overview">Muhtasari</button>
+        <button class="nav-item" type="button" data-view="payments" data-i18n="payments">Malipo</button>
+        <button class="nav-item" type="button" data-view="customers" data-i18n="customers">Wateja wa WiFi</button>
+        <button class="nav-item" type="button" data-view="packages" data-i18n="packages">Vifurushi</button>
+        <button class="nav-item" type="button" data-view="services" data-i18n="services">Hali ya huduma</button>
+        <button id="admins-nav" class="nav-item" type="button" data-view="admins" data-i18n="admin_accounts" hidden>Akaunti za Admin</button>
+        <div class="sidebar-role"><span data-i18n="role">ROLE</span><strong id="sidebar-current-role" data-i18n="owner_admin">Mmiliki / Admin</strong></div>
+      </aside>
+
+      <div class="dashboard-content">
+        <div class="content-heading">
+          <div>
+            <p class="eyebrow">MANUEL DELEBOS WIFI</p>
+            <h1 id="view-title" data-i18n="overview">Muhtasari</h1>
+            <p id="welcome-owner" class="muted" data-i18n="welcome_dashboard">Karibu kwenye usimamizi wa WiFi.</p>
+          </div>
+          <button id="refresh" class="secondary" type="button" data-i18n="refresh">Onyesha upya</button>
+        </div>
+        <p id="message" class="form-message" role="status" aria-live="polite"></p>
+
+        <section class="view-panel" data-panel="overview">
+          <div class="stats-grid">
+            <article class="stat-card"><span data-i18n="stat_customers">Wateja waliosajili ombi</span><strong id="stat-customers">0</strong><small data-i18n="stat_customers_hint">Simu tofauti zilizoomba kifurushi</small></article>
+            <article class="stat-card"><span data-i18n="stat_pending">Malipo yanayosubiri</span><strong id="stat-pending">0</strong><small data-i18n="stat_pending_hint">Yahitaji uhakiki wa HaloPesa</small></article>
+            <article class="stat-card"><span data-i18n="stat_confirmed">Yaliyothibitishwa</span><strong id="stat-confirmed">0</strong><small data-i18n="stat_confirmed_hint">Uthibitisho wa admin</small></article>
+            <article class="stat-card"><span data-i18n="stat_revenue">Mapato yaliyothibitishwa</span><strong id="stat-revenue">TSh 0</strong><small data-i18n="stat_revenue_hint">Si malipo yanayosubiri</small></article>
+          </div>
+          <div class="notice warning" id="service-notice"></div>
+          <article class="content-card">
+            <div class="card-heading"><div><h2 data-i18n="recent_requests">Maombi ya karibuni</h2><p data-i18n="recent_requests_hint">Thibitisha malipo baada ya kulinganisha muamala kwenye HaloPesa.</p></div><button class="text-button" type="button" data-go="payments" data-i18n="show_all_payments">Ona malipo yote</button></div>
+            <div class="table-wrap"><table><thead><tr><th data-i18n="date">Tarehe</th><th data-i18n="package">Kifurushi</th><th data-i18n="amount">Kiasi</th><th data-i18n="phone">Simu</th><th data-i18n="transaction">Muamala</th><th data-i18n="status">Hali</th><th data-i18n="action">Kitendo</th></tr></thead><tbody id="recent-payments"></tbody></table></div>
+          </article>
+        </section>
+
+        <section class="view-panel" data-panel="payments" hidden>
+          <article class="content-card">
+            <div class="card-heading"><div><h2 data-i18n="payment_review">Uhakiki wa malipo</h2><p data-i18n="payment_review_hint">Thibitisha malipo kwenye HaloPesa kabla ya kukubali ombi.</p></div></div>
+            <div class="table-wrap"><table><thead><tr><th data-i18n="date">Tarehe</th><th data-i18n="package">Kifurushi</th><th data-i18n="amount">Kiasi</th><th data-i18n="phone">Simu</th><th data-i18n="transaction">Muamala</th><th data-i18n="status">Hali</th><th data-i18n="action">Kitendo</th></tr></thead><tbody id="payments"></tbody></table></div>
+          </article>
+        </section>
+
+        <section class="view-panel" data-panel="customers" hidden>
+          <article class="content-card">
+            <div class="card-heading"><div><h2 data-i18n="customers">Wateja wa WiFi</h2><p data-i18n="customer_list_hint">Orodha hii inatokana na maombi ya malipo yaliyowasilishwa. Haimaanishi kifaa kimeunganishwa na router.</p></div></div>
+            <div class="table-wrap"><table><thead><tr><th data-i18n="customer_phone">Namba ya mteja</th><th data-i18n="customer_role">Role</th><th data-i18n="requests">Maombi</th><th data-i18n="paid">Yaliyolipwa</th><th data-i18n="pending">Yanayosubiri</th><th data-i18n="last_request">Ombi la mwisho</th></tr></thead><tbody id="customers"></tbody></table></div>
+          </article>
+        </section>
+
+        <section class="view-panel" data-panel="packages" hidden>
+          <article class="content-card">
+            <div class="card-heading"><div><h2 data-i18n="packages_title">Vifurushi vinavyouzwa</h2><p data-i18n="packages_hint">Bei na muda vinavyoonyeshwa kwa wateja.</p></div></div>
+            <div class="table-wrap"><table><thead><tr><th data-i18n="package">Kifurushi</th><th data-i18n="duration">Muda</th><th data-i18n="amount">Bei</th><th data-i18n="description">Maelezo</th></tr></thead><tbody id="packages"></tbody></table></div>
+            <p class="notice" data-i18n="packages_edit_note">Kubadilisha bei kunahitaji kusasisha orodha ya vifurushi kwenye server na kuiwasha tena. Dashboard haibadilishi bei moja kwa moja.</p>
+          </article>
+        </section>
+
+        <section class="view-panel" data-panel="services" hidden>
+          <div class="service-grid">
+            <article class="content-card service-card"><span data-i18n="sms">SMS</span><strong id="sms-status" data-i18n="checking">Inakagua...</strong><p data-i18n="sms_details">Ujumbe hutumwa baada ya kuthibitisha muamala ikiwa provider amesanidiwa.</p></article>
+            <article class="content-card service-card"><span data-i18n="router">Router</span><strong id="router-status" data-i18n="checking">Inakagua...</strong><p data-i18n="router_details">Uidhinishaji wa WiFi haupatikani hadi router API iunganishwe.</p></article>
+            <article class="content-card service-card"><span data-i18n="direct_payments">Malipo ya moja kwa moja</span><strong id="gateway-status" data-i18n="not_connected">Haijaunganishwa</strong><p data-i18n="gateway_details">Kwa sasa mteja anatuma HaloPesa kawaida na mmiliki anakagua ombi.</p></article>
+            <article class="content-card service-card"><span data-i18n="server">Server</span><strong class="online-status" data-i18n="online">Inaendesha</strong><p data-i18n="server_details">Server ikisimama, tovuti na paneli hii hazitapatikana.</p></article>
+          </div>
+        </section>
+
+        <section class="view-panel" data-panel="admins" hidden>
+          <article class="content-card">
+            <div class="card-heading"><div><h2 data-i18n="admin_accounts">Akaunti za Admin</h2><p data-i18n="admins_hint">Mmiliki pekee ndiye anayeweza kuongeza au kusimamia akaunti za Admin.</p></div></div>
+            <form id="add-admin-form" class="admin-create-form">
+              <label for="new-admin-name" data-i18n="admin_name">Jina la Admin</label>
+              <input id="new-admin-name" name="name" autocomplete="off" minlength="2" maxlength="60" required>
+              <label for="new-admin-password" data-i18n="new_admin_password">Tengeneza password yako</label>
+              <input id="new-admin-password" name="password" type="password" autocomplete="new-password" minlength="12" required>
+              <p class="form-hint" data-i18n="password_min_hint">Tumia password ya kipekee yenye angalau herufi 12.</p>
+              <button type="submit" data-i18n="add_admin">Ongeza Admin</button>
+              <p id="admins-message" class="form-message" role="status" aria-live="polite"></p>
+            </form>
+          </article>
+          <article class="content-card">
+            <div class="table-wrap"><table><thead><tr><th data-i18n="admin_name">Jina la Admin</th><th data-i18n="account_type">Aina ya akaunti</th></tr></thead><tbody id="admins"></tbody></table></div>
+          </article>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#198754">
+  <title data-i18n-title="help_page_title">Msaada — Manuel Delebos WiFi</title>
+  <link rel="stylesheet" href="/assets/style.css?v=20261229-system-background">
+  <link rel="stylesheet" href="/assets/help.css?v=20261229-system-background">
+</head>
+<body class="help-page">
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Manuel Delebos WiFi mwanzo">
+      <span class="brand-mark">M</span>
+      <span>Manuel <span class="brand-light">Delebos WiFi</span></span>
+    </a>
+    <div class="language-picker">
+      <button class="language-toggle" type="button" aria-label="Badili lugha" data-i18n-aria="language_button" aria-expanded="false" aria-controls="language-menu"><span aria-hidden="true">◎</span><span data-language-current>SW</span><span aria-hidden="true">⌄</span></button>
+      <div class="language-menu" id="language-menu" hidden role="group" aria-label="Lugha / Language">
+        <button type="button" data-language="sw" aria-pressed="true">Kiswahili</button>
+        <button type="button" data-language="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+  </header>
+  <main class="help-main">
+    <a class="help-back" href="/" data-i18n="back_home">← Rudi mwanzo</a>
+    <section class="help-card" aria-labelledby="help-title">
+      <div class="eyebrow dark">MANUEL DELEBOS WIFI</div>
+      <h1 id="help-title" data-i18n="help_title">Tunahitaji kukusaidia?</h1>
+      <p class="help-intro"><span data-i18n="help_intro">Wasiliana nasi kwa njia unayopendelea. Namba yetu ya msaada ni</span> <strong>0627 253 963</strong>.</p>
+      <div class="contact-options">
+        <a class="contact-option" href="tel:+255627253963">
+          <span class="contact-icon" aria-hidden="true">☎</span>
+          <span><strong data-i18n="call_us">Piga simu</strong><small data-i18n="call_desc">Ongea nasi moja kwa moja</small></span>
+          <span class="contact-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="contact-option" href="https://wa.me/255627253963?text=Habari%2C%20nahitaji%20msaada%20wa%20Manuel%20Delebos%20WiFi." data-whatsapp-text="whatsapp_message" target="_blank" rel="noopener noreferrer">
+          <span class="contact-icon" aria-hidden="true">◉</span>
+          <span><strong>WhatsApp</strong><small data-i18n="whatsapp_desc">Tutumie ujumbe WhatsApp</small></span>
+          <span class="contact-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="contact-option" href="sms:+255627253963">
+          <span class="contact-icon" aria-hidden="true">✉</span>
+          <span><strong data-i18n="send_sms">Tuma SMS</strong><small data-i18n="sms_desc">Hufungua programu ya SMS kwenye simu yako</small></span>
+          <span class="contact-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="help-footer"><span>© <span id="help-year"></span> Manuel Delebos WiFi</span><span data-i18n="footer_tagline">Mtandao wako. Ulimwengu wako.</span></footer>
+  <script src="/assets/language.js?v=20261230-optional-reference" defer></script>
+  <script defer>document.querySelector('#help-year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

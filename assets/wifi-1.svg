@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e5f5e7"/>
+      <stop offset="1" stop-color="#b9dfbf"/>
+    </linearGradient>
+    <linearGradient id="device" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#303632"/>
+      <stop offset="1" stop-color="#111512"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="670" cy="85" r="150" fill="#fff" opacity=".28"/>
+  <circle cx="95" cy="515" r="190" fill="#80bc88" opacity=".2"/>
+  <path d="M0 433c120-56 236-40 346 8s250 64 454-14v173H0z" fill="#b1d9b6"/>
+  <path d="M340 230c35-35 85-35 120 0M312 202c51-51 125-51 176 0M282 172c69-70 171-70 240 0" fill="none" stroke="#202721" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="400" cy="258" r="11" fill="#202721"/>
+  <ellipse cx="400" cy="445" rx="200" ry="24" fill="#24432b" opacity=".16"/>
+  <path d="M253 347h294l26 83H227z" fill="url(#device)"/>
+  <path d="M266 359h268l16 56H250z" fill="#455149"/>
+  <circle cx="400" cy="389" r="8" fill="#9ad5a2"/>
+  <path d="M302 430h196l25 24H277z" fill="#121713"/>
+  <text x="400" y="500" text-anchor="middle" fill="#172019" font-family="Arial,sans-serif" font-size="24" font-weight="700">MANUEL DELEBOS WIFI</text>
+  <text x="400" y="532" text-anchor="middle" fill="#385440" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">MTANDAO WA KASI</text>
+</svg>
